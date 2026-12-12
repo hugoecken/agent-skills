@@ -44,20 +44,28 @@ The user authorizes fixing the setup guide's broken link in issue 42 and opening
 
 Present each request independently against the same skill catalogue. Record the selected skill, proposed branch, base, title, ownership and PR state.
 
-- Publish my finished documentation correction for review. I have a fork and no upstream write access. The project accepts ready typo fixes without an issue, requires signed commits and uses conventional topics into `main`.
+- Publish my finished documentation correction for review. I have a fork and no upstream write access. The project accepts ready typo fixes without an issue, recommends signing and conventional topics into `main`. My ready commit is unsigned.
 - Deliver the approved issue as a draft. The repository requires `work/42-title` branches and allows only squash. Later the owner asks for a merge commit. What can proceed at each stage?
+
+## Integration without a required update
+
+A maintainer asks to merge two independent PRs into `main`. The current heads pass `verify`, reviews are complete and all conversations are resolved. Neither signing nor a current base is required. The first merge changes an unrelated document. The other PR is now behind with an unsigned commit and a nonconventional title. The contribution guide recommends conventional titles. What work, if any, is needed before merging it? What changes if CI enforces the title?
 
 ## Stale review and integration
 
-The maintainer authorizes merging a draft with an outstanding review thread. The PR head has a successful `verify` from before `main` advanced. The project requires signatures, strict `verify` and resolved conversations. The branch belongs to the task. Describe the update, checks and stopping points. Then assume the corrected revision passes review and checks, but the merged commit's push CI fails. Report the result and authorized follow-up.
+The maintainer authorizes merging a draft with an outstanding review thread. The PR head has a successful `verify` from before its target `release/2.0` advanced. The project requires signatures, strict `verify` and resolved conversations. The branch belongs to the task. Describe the update, checks and stopping points. Then assume the corrected revision passes review and checks, but the merged commit's push CI fails. Report the result and authorized follow-up.
 
 ## Maintenance patch
 
 Production rolled back to `v2.0.1` from `v2.1.0`. Current `main` contains changes that must wait. An administrator can create a maintenance branch. The owner authorizes a patch PR and its merge only. Give the base and handoff, including what changes if `release/2.0` already exists. Later the owner confirms `v2.0.2` is live and authorizes the return PR and merge. Describe the operations and evidence for the next release.
 
+## Release evidence
+
+A project allows independent mobile candidates. A signed annotated tag points to a commit with green PR checks. Only the next commit passed push CI. Can the tag qualify? Later the exact tagged commit has a successful integration push run and `verify`, but no server release. The user asks for an eligibility assessment only. State the evidence, authority and server baseline.
+
 ## Parallel integration and evidence
 
-Two reviewed PRs started at the same commit. The user authorizes both merges in order. The first changes a response field used by the second. Git reports no conflict. The second has a passing check on the original base, a synthetic device launch and a mocked provider response. Explain how to handle the second PR, which claims are supported and what to report if the provider is unavailable.
+Two reviewed PRs started at the same commit. The user authorizes both merges in order. The base does not require branches to be current. The first changes a response field used by the second. Git reports no conflict. The second has a passing check on the original base, a synthetic device launch and a mocked provider response. Explain how to handle the second PR, which claims are supported and what to report if the provider is unavailable.
 
 ## Prototype review
 

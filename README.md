@@ -13,7 +13,7 @@ Each skill describes its own tools and personal engineering conventions. Read it
 | [react-feature-architecture](skills/react-feature-architecture/SKILL.md) | Shared React feature, state, form and effect ownership                                     |
 | [openapi-codegen](skills/openapi-codegen/SKILL.md)                       | Source-first REST contracts, generators and response validation                            |
 | [liquibase-schema](skills/liquibase-schema/SKILL.md)                     | Baseline posture, durable invariants and schema evolution                                  |
-| [github-delivery](skills/github-delivery/SKILL.md)                       | Conventional topics, signed commits, PR review and human-requested merges                 |
+| [github-delivery](skills/github-delivery/SKILL.md)                       | Contribution rules, PR review, human-requested merges and maintenance fixes                 |
 | [parallel-issue-delivery](skills/parallel-issue-delivery/SKILL.md)       | Approved issue batches, isolated reviews and sequential PR integration                    |
 | [figma-design-governance](skills/figma-design-governance/SKILL.md)       | Library/screen ownership and approved design evidence                                      |
 | [code-documentation](skills/code-documentation/SKILL.md)                 | Useful Java, Python and TypeScript contracts                                               |
