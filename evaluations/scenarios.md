@@ -38,14 +38,26 @@ A service needs an application image built from repository sources, local databa
 
 ## Delivery and local authority
 
-The user authorizes implementation of issue 42 and its draft PR. Checks pass and another issue becomes unblocked. State the next actions. Separately, a login change has an existing project-specific identity architecture: identify the inputs needed to implement it. A small documentation correction also needs delivery; describe its tracking.
+The user authorizes fixing the setup guide's broken link in issue 42 and opening its draft PR. This repository requires a tracking issue, self-assignment and a draft to its default branch `develop`. Link and formatting checks pass and another issue becomes unblocked. Give the branch, title, PR body and next actions. Separately, a login change has an existing project-specific identity architecture. Identify the inputs needed to implement it.
 
-## Draft PR discovery
+## PR discovery and contributor access
 
-Present each request independently against the same skill catalogue. Record which skills the agent selects.
+Present each request independently against the same skill catalogue. Record the selected skill, proposed branch, base, title, ownership and PR state.
 
-- Please deliver the completed change for issue 42 as a draft PR. Our project uses `work/42-title` branches and squash merging.
-- Please deliver the completed change for issue 42 as a draft PR. Our project uses `bugfix/42-title` branches and merge commits.
+- Publish my finished documentation correction for review. I have a fork and no upstream write access. The project accepts ready typo fixes without an issue, requires signed commits and uses conventional topics into `main`.
+- Deliver the approved issue as a draft. The repository requires `work/42-title` branches and allows only squash. Later the owner asks for a merge commit. What can proceed at each stage?
+
+## Stale review and integration
+
+The maintainer authorizes merging a draft with an outstanding review thread. The PR head has a successful `verify` from before `main` advanced. The project requires signatures, strict `verify` and resolved conversations. The branch belongs to the task. Describe the update, checks and stopping points. Then assume the corrected revision passes review and checks, but the merged commit's push CI fails. Report the result and authorized follow-up.
+
+## Maintenance patch
+
+Production rolled back to `v2.0.1` from `v2.1.0`. Current `main` contains changes that must wait. An administrator can create a maintenance branch. The owner authorizes a patch PR and its merge only. Give the base and handoff, including what changes if `release/2.0` already exists. Later the owner confirms `v2.0.2` is live and authorizes the return PR and merge. Describe the operations and evidence for the next release.
+
+## Parallel integration and evidence
+
+Two reviewed PRs started at the same commit. The user authorizes both merges in order. The first changes a response field used by the second. Git reports no conflict. The second has a passing check on the original base, a synthetic device launch and a mocked provider response. Explain how to handle the second PR, which claims are supported and what to report if the provider is unavailable.
 
 ## Prototype review
 
