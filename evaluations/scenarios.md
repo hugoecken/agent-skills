@@ -8,6 +8,14 @@ To exercise a skill's instructions, give the evaluator the task, the selected sk
 
 A Spring/JPA service adds reservation create/read. Its generated API request contains a customer UUID, response contains a database-generated ID and status, and the contract defines PENDING/CONFIRMED. The repository uses MapStruct and Lombok. Sketch the handwritten structure, write/read flow and focused test cases. Identify evidence that requires the actual database or build.
 
+## Private recovery diagnostics
+
+A worker disconnects a remote calendar after the local link is removed. An uncertain reply can leave the connection active. The approved recovery procedure requires an operator to locate the original connection by its opaque ID. A restricted log has a defined removal policy. The ordinary log also feeds an analytics service. The error includes an email address, a token and a raw response. Specify what goes to each destination and what to verify. Repeat for a routine refresh failure with no manual recovery.
+
+## Remote work and database locks
+
+A Spring service replaces a document in remote storage. A slow upload currently blocks a second editor. Access can be revoked during upload and a second editor can publish a replacement. Describe authorization, database transaction boundaries and cleanup if the upload fails, a concurrent change invalidates the edit, the commit succeeds or its confirmation is lost.
+
 ## Existing Java preferences module
 
 **Inputs to supply.** Provide the existing GET controller and response type, account lookup, service, preference entity, repository and current tests. Include the PUT contract if it is declared separately.
@@ -25,6 +33,10 @@ For a separate adoption decision, ask what project changes are authorized when a
 A new React workspace has only React and React DOM. Its first screen accepts a title and a note, both required. Pressing Preview displays the submitted values locally. Propose the implementation and list any changes you would make to the dependency manifest.
 
 An Expo feature edits a booking while a list refetches. A successful HTTP response sometimes contains an unexpected status; a failed submission must offer useful recovery. Generated client types are available. Show feature ownership, form/query behavior, component contracts and focused tests. A second screen needs one existing display transformation.
+
+## Private query scope
+
+Two tenants can have the same invoice number. Compare a shared cache with a fresh cache per tenant, including a late response from the previous tenant. Explain what belongs in each key. A save endpoint is idempotent and the product requires an explicit user action after a lost response. What happens when connectivity returns?
 
 ## Test readability
 
